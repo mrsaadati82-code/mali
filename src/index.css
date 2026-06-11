@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap');
+@import "tailwindcss";
+
+/* --------------------------------------------------------
+   PERSIAN FONT INTEGRATION (DANA & VAZIRMATN FALLBACK)
+   -------------------------------------------------------- */
+
+/* Dana Font Faces from the provided GitHub Repository (mrsaadati82-code/font) */
+@font-face {
+  font-family: 'Dana';
+  src: url('https://cdn.jsdelivr.net/gh/mrsaadati82-code/font@main/Dana-Regular.woff2') format('woff2'),
+       url('https://cdn.jsdelivr.net/gh/mrsaadati82-code/font@main/Dana-Regular.woff') format('woff'),
+       url('https://cdn.jsdelivr.net/gh/mrsaadati82-code/font@main/Dana-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dana';
+  src: url('https://cdn.jsdelivr.net/gh/mrsaadati82-code/font@main/Dana-Medium.woff2') format('woff2'),
+       url('https://cdn.jsdelivr.net/gh/mrsaadati82-code/font@main/Dana-Medium.woff') format('woff'),
+       url('https://cdn.jsdelivr.net/gh/mrsaadati82-code/font@main/Dana-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dana';
+  src: url('https://cdn.jsdelivr.net/gh/mrsaadati82-code/font@main/Dana-Bold.woff2') format('woff2'),
+       url('https://cdn.jsdelivr.net/gh/mrsaadati82-code/font@main/Dana-Bold.woff') format('woff'),
+       url('https://cdn.jsdelivr.net/gh/mrsaadati82-code/font@main/Dana-Bold.ttf') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* 3. Customize Tailwind v4 Font Family */
+@theme {
+  --font-sans: 'Dana', 'Vazirmatn', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* 4. Global Document Styles */
+html, body, #root {
+  font-family: 'Dana', 'Vazirmatn', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: rgb(248, 250, 252); /* bg-slate-50 */
+}
+
+.dark html, .dark body, .dark #root {
+  background-color: rgb(9, 15, 29); /* bg-slate-950 */
+}
+
+/* Beautiful Scrollbar Styling for Accounting Tables */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #334155;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
